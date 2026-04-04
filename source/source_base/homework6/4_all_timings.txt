@@ -5,7 +5,7 @@ TIME STATISTICS
 ------------------------------------------------------
              total      0.00   1        0.00   0.00   
  Basic       SimpleLoop 0.43   1        0.43   0.00   
- MathOps     SlowFunc   0.43   1        0.43   0.00   
+ MathOps     SlowFunc   0.45   1        0.45   0.00   
  MathOps     FastFunc   0.01   1        0.01   0.00   
  NestedClass OuterTask  0.02   1        0.02   0.00   
  NestedClass InnerTask  0.02   3        0.01   0.00   

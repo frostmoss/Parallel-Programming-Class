@@ -1,27 +1,34 @@
 {
-    "total": 0.894079,
+    "total": 0.9054,
     "sub": [
         {
             "class_name": "Basic",
             "sub": [
                 {
                 "name": "SimpleLoop",
-                "cpu_second": 0.431073,
+                "cpu_second": 0.430902,
                 "calls": 1,
-                "cpu_second_per_call": 0.431073000000000,
-                "cpu_second_per_total": 0.482141958372806
+                "cpu_second_per_call": 0.430902000000000,
+                "cpu_second_per_total": 0.475924453280318
                 }
             ]
         },
         {
-            "class_name": "Data",
+            "class_name": "LinearAlgebra",
             "sub": [
                 {
-                "name": "Sort",
-                "cpu_second": 0.00543499999999986,
+                "name": "MatrixTrace",
+                "cpu_second": 0.0342690000000001,
                 "calls": 1,
-                "cpu_second_per_call": 0.005435000000000,
-                "cpu_second_per_total": 0.006078881172693
+                "cpu_second_per_call": 0.034269000000000,
+                "cpu_second_per_total": 0.037849569251160
+                },
+                {
+                "name": "VectorDotProduct",
+                "cpu_second": 0.868606,
+                "calls": 1,
+                "cpu_second_per_call": 0.868606000000000,
+                "cpu_second_per_total": 0.959361608129004
                 }
             ]
         },
@@ -30,17 +37,17 @@
             "sub": [
                 {
                 "name": "FastFunc",
-                "cpu_second": 0.00552300000000006,
+                "cpu_second": 0.00547800000000009,
                 "calls": 1,
-                "cpu_second_per_call": 0.005523000000000,
-                "cpu_second_per_total": 0.006177306479629
+                "cpu_second_per_call": 0.005478000000000,
+                "cpu_second_per_total": 0.006050364479788
                 },
                 {
                 "name": "SlowFunc",
-                "cpu_second": 0.433782,
+                "cpu_second": 0.445642,
                 "calls": 1,
-                "cpu_second_per_call": 0.433782000000000,
-                "cpu_second_per_total": 0.485171891969278
+                "cpu_second_per_call": 0.445642000000000,
+                "cpu_second_per_total": 0.492204550474928
                 }
             ]
         },
@@ -49,29 +56,36 @@
             "sub": [
                 {
                 "name": "InnerTask",
-                "cpu_second": 0.0169809999999999,
+                "cpu_second": 0.0164829999999999,
                 "calls": 3,
-                "cpu_second_per_call": 0.005660333333333,
-                "cpu_second_per_total": 0.018992728830450
+                "cpu_second_per_call": 0.005494333333333,
+                "cpu_second_per_total": 0.018205213165452
                 },
                 {
                 "name": "OuterTask",
-                "cpu_second": 0.0169860000000001,
+                "cpu_second": 0.0164879999999999,
                 "calls": 1,
-                "cpu_second_per_call": 0.016986000000000,
-                "cpu_second_per_total": 0.018998321177435
+                "cpu_second_per_call": 0.016488000000000,
+                "cpu_second_per_total": 0.018210735586481
                 }
             ]
         },
         {
-            "class_name": "Physics",
+            "class_name": "NumberTheory",
             "sub": [
                 {
-                "name": "Integrate",
-                "cpu_second": 0.460053,
+                "name": "PiSeries",
+                "cpu_second": 0.0347870000000001,
                 "calls": 1,
-                "cpu_second_per_call": 0.460053000000000,
-                "cpu_second_per_total": 0.514555201497854
+                "cpu_second_per_call": 0.034787000000000,
+                "cpu_second_per_total": 0.038421692069804
+                },
+                {
+                "name": "PrimeSimulation",
+                "cpu_second": 0.104965,
+                "calls": 1,
+                "cpu_second_per_call": 0.104965000000000,
+                "cpu_second_per_total": 0.115932184669759
                 }
             ]
         },
@@ -80,10 +94,29 @@
             "sub": [
                 {
                 "name": "CallLoop",
-                "cpu_second": 0.0280149999999999,
+                "cpu_second": 0.0289469999999999,
                 "calls": 5,
-                "cpu_second_per_call": 0.005603000000000,
-                "cpu_second_per_total": 0.031333920156944
+                "cpu_second_per_call": 0.005789400000000,
+                "cpu_second_per_total": 0.031971504307488
+                }
+            ]
+        },
+        {
+            "class_name": "SpecialFunctions",
+            "sub": [
+                {
+                "name": "ExpGrowth",
+                "cpu_second": 0.0641880000000001,
+                "calls": 1,
+                "cpu_second_per_call": 0.064188000000000,
+                "cpu_second_per_total": 0.070894632206760
+                },
+                {
+                "name": "LogStatistics",
+                "cpu_second": 0.0504069999999999,
+                "calls": 1,
+                "cpu_second_per_call": 0.050407000000000,
+                "cpu_second_per_total": 0.055673735365584
                 }
             ]
         }

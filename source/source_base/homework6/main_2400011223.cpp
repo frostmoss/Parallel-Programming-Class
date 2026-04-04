@@ -103,7 +103,7 @@ int main() {
     std::cout << "Status: Timer DISABLED." << std::endl;
     timer::start("DisabledTest", "ShouldNotShow");
     fast_computation();
-    timer::end("DisabledTest", "ShouldNotShow"); // 这里的操作不会被记录
+    timer::end("DisabledTest", "ShouldNotShow"); //although we have these code ,it can't work due to the checking program of the function "timer::end" and "timer::start"
 
     timer::enable();
     std::cout << "Status: Timer ENABLED again." << std::endl;
@@ -125,24 +125,70 @@ int main() {
     std::cout << "Message: All 5 repeated timings complete." << std::endl;
 
     // --- Task 10: Comprehensive Timing ---
-    std::cout << "\n[Task 10] Running comprehensive tasks..." << std::endl;
-    
-    // 任务组 A: 物理模拟相关 (模拟)
-    timer::start("Physics", "Integrate");
-    slow_computation();
-    timer::end("Physics", "Integrate");
+    std::cout << "\n[Task 10] Running enhanced comprehensive tasks..." << std::endl;
 
-    // 任务组 B: 数据处理相关 (模拟)
-    timer::start("Data", "Sort");
-    fast_computation();
-    timer::end("Data", "Sort");
+    // --- 类别 1: LinearAlgebra (线性代数相关) ---
+    // 任务 A: 向量点积运算
+    timer::start("LinearAlgebra", "VectorDotProduct");
+    double dot_product = 0;
+    for (int i = 0; i < 2e7; ++i) {
+        dot_product += std::sin(i) * std::cos(i); 
+    }
+    timer::end("LinearAlgebra", "VectorDotProduct");
+
+    // 任务 B: 模拟矩阵求踪 (Matrix Trace)
+    timer::start("LinearAlgebra", "MatrixTrace");
+    double trace = 0;
+    for (int i = 0; i < 1e7; ++i) {
+        trace += std::sqrt(static_cast<double>(i));
+    }
+    timer::end("LinearAlgebra", "MatrixTrace");
+
+
+    // --- 类别 2: NumberTheory (数论与级数相关) ---
+    // 任务 A: 莱布尼茨级数估算 Pi
+    timer::start("NumberTheory", "PiSeries");
+    double pi_estimate = 0;
+    for (int i = 1; i < 1e7; ++i) {
+        pi_estimate += (i % 2 == 0 ? -1.0 : 1.0) / (2.0 * i - 1.0);
+    }
+    timer::end("NumberTheory", "PiSeries");
+
+    // 任务 B: 模拟素数筛选逻辑 (简单循环版)
+    timer::start("NumberTheory", "PrimeSimulation");
+    long long sum_primes = 0;
+    for (int i = 2; i < 5e5; ++i) {
+        bool is_prime = true;
+        for (int j = 2; j * j <= i; ++j) {
+            if (i % j == 0) { is_prime = false; break; }
+        }
+        if (is_prime) sum_primes += i;
+    }
+    timer::end("NumberTheory", "PrimeSimulation");
+
+
+    // --- 类别 3: SpecialFunctions (特殊函数相关) ---
+    // 任务 A: 指数增长模拟
+    timer::start("SpecialFunctions", "ExpGrowth");
+    double exp_sum = 0;
+    for (int i = 0; i < 5e6; ++i) {
+        exp_sum += std::exp(-static_cast<double>(i) / 1e6);
+    }
+    timer::end("SpecialFunctions", "ExpGrowth");
+
+    // 任务 B: 对数统计
+    timer::start("SpecialFunctions", "LogStatistics");
+    double log_sum = 0;
+    for (int i = 1; i < 5e6; ++i) {
+        log_sum += std::log(static_cast<double>(i));
+    }
+    timer::end("SpecialFunctions", "LogStatistics");
+
 
     std::cout << "\n--- FINAL COMPREHENSIVE REPORT ---" << std::endl;
-    // 最终输出到控制台（不提供 ofstream 则默认只输出到控制台，
-    // 但根据你提供的 cpp，print_all 会同时输出到屏幕和文件）
-    std::ofstream summary_ofs("comprehensive_summary.txt");
-    timer::print_all(summary_ofs, true);
-    summary_ofs.close();
-
+    // 确保在最后输出前 timer 是 enable 的
+    timer::enable();
+    std::ofstream null_ofs; 
+    timer::print_all(null_ofs, true);
     return 0;
 }
