@@ -1,0 +1,12 @@
+
+TIME STATISTICS
+------------------------------------------------------
+ CLASS_NAME     NAME    TIME/s  CALLS   AVG/s  PER/%  
+------------------------------------------------------
+             total      0.89   2        0.45   100.00 
+ Basic       SimpleLoop 0.43   1        0.43   48.21  
+ MathOps     SlowFunc   0.43   1        0.43   48.52  
+ NestedClass OuterTask  0.02   1        0.02   1.90   
+ NestedClass InnerTask  0.02   3        0.01   1.90   
+------------------------------------------------------
+

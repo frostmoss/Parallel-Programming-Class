@@ -1,0 +1,91 @@
+{
+    "total": 0.894079,
+    "sub": [
+        {
+            "class_name": "Basic",
+            "sub": [
+                {
+                "name": "SimpleLoop",
+                "cpu_second": 0.431073,
+                "calls": 1,
+                "cpu_second_per_call": 0.431073000000000,
+                "cpu_second_per_total": 0.482141958372806
+                }
+            ]
+        },
+        {
+            "class_name": "Data",
+            "sub": [
+                {
+                "name": "Sort",
+                "cpu_second": 0.00543499999999986,
+                "calls": 1,
+                "cpu_second_per_call": 0.005435000000000,
+                "cpu_second_per_total": 0.006078881172693
+                }
+            ]
+        },
+        {
+            "class_name": "MathOps",
+            "sub": [
+                {
+                "name": "FastFunc",
+                "cpu_second": 0.00552300000000006,
+                "calls": 1,
+                "cpu_second_per_call": 0.005523000000000,
+                "cpu_second_per_total": 0.006177306479629
+                },
+                {
+                "name": "SlowFunc",
+                "cpu_second": 0.433782,
+                "calls": 1,
+                "cpu_second_per_call": 0.433782000000000,
+                "cpu_second_per_total": 0.485171891969278
+                }
+            ]
+        },
+        {
+            "class_name": "NestedClass",
+            "sub": [
+                {
+                "name": "InnerTask",
+                "cpu_second": 0.0169809999999999,
+                "calls": 3,
+                "cpu_second_per_call": 0.005660333333333,
+                "cpu_second_per_total": 0.018992728830450
+                },
+                {
+                "name": "OuterTask",
+                "cpu_second": 0.0169860000000001,
+                "calls": 1,
+                "cpu_second_per_call": 0.016986000000000,
+                "cpu_second_per_total": 0.018998321177435
+                }
+            ]
+        },
+        {
+            "class_name": "Physics",
+            "sub": [
+                {
+                "name": "Integrate",
+                "cpu_second": 0.460053,
+                "calls": 1,
+                "cpu_second_per_call": 0.460053000000000,
+                "cpu_second_per_total": 0.514555201497854
+                }
+            ]
+        },
+        {
+            "class_name": "Repeated",
+            "sub": [
+                {
+                "name": "CallLoop",
+                "cpu_second": 0.0280149999999999,
+                "calls": 5,
+                "cpu_second_per_call": 0.005603000000000,
+                "cpu_second_per_total": 0.031333920156944
+                }
+            ]
+        }
+    ]
+}

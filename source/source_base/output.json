@@ -1,0 +1,55 @@
+{
+    "total": 0,
+    "sub": [
+        {
+            "class_name": "Basic",
+            "sub": [
+                {
+                "name": "SimpleLoop",
+                "cpu_second": 0.431073,
+                "calls": 1,
+                "cpu_second_per_call": 0.431073000000000,
+                "cpu_second_per_total": Infinity
+                }
+            ]
+        },
+        {
+            "class_name": "MathOps",
+            "sub": [
+                {
+                "name": "FastFunc",
+                "cpu_second": 0.00552300000000006,
+                "calls": 1,
+                "cpu_second_per_call": 0.005523000000000,
+                "cpu_second_per_total": Infinity
+                },
+                {
+                "name": "SlowFunc",
+                "cpu_second": 0.433782,
+                "calls": 1,
+                "cpu_second_per_call": 0.433782000000000,
+                "cpu_second_per_total": Infinity
+                }
+            ]
+        },
+        {
+            "class_name": "NestedClass",
+            "sub": [
+                {
+                "name": "InnerTask",
+                "cpu_second": 0.0169809999999999,
+                "calls": 3,
+                "cpu_second_per_call": 0.005660333333333,
+                "cpu_second_per_total": Infinity
+                },
+                {
+                "name": "OuterTask",
+                "cpu_second": 0.0169860000000001,
+                "calls": 1,
+                "cpu_second_per_call": 0.016986000000000,
+                "cpu_second_per_total": Infinity
+                }
+            ]
+        }
+    ]
+}
