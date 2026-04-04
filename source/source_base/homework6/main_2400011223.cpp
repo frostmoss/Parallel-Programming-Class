@@ -80,7 +80,7 @@ int main() {
 
     // --- Task 4: Print All Timings ---
     std::cout << "\n[Task 4] Writing all timings to file..." << std::endl;
-    std::ofstream task4_ofs("4_all_timings.txt");
+    std::ofstream task4_ofs("Task4_all_timings.txt");
     if (task4_ofs.is_open()) {
 	ModuleBase::timer::print_all(task4_ofs, false);
 	task4_ofs.close();
@@ -89,7 +89,7 @@ int main() {
 
     // --- Task 5: Write Timings to JSON ---
     std::cout << "\n[Task 5] Exporting to JSON..." << std::endl;
-    timer::write_to_json("output.json");
+    timer::write_to_json("Task5_output.json");
     std::cout << "Message: JSON file 'output.json' has been created." << std::endl;
 
     // --- Task 6: Print Until Now ---
@@ -110,7 +110,7 @@ int main() {
 
     // --- Task 8: Finish Function ---
     std::cout << "\n[Task 8] Finalizing and printing to file..." << std::endl;
-    std::ofstream final_ofs("final_report.txt");
+    std::ofstream final_ofs("Task8_final_report.txt");
     timer::finish(final_ofs, true, true);
     final_ofs.close();
     std::cout << "Message: Final timings written to final_report.txt" << std::endl;
