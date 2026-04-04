@@ -126,9 +126,8 @@ int main() {
 
     // --- Task 10: Comprehensive Timing ---
     std::cout << "\n[Task 10] Running enhanced comprehensive tasks..." << std::endl;
-
+	//采用的数学计算使用ai生成，考虑到有最短时间忽略，调高了一些运算规模避免被忽视
     // --- 类别 1: LinearAlgebra (线性代数相关) ---
-    // 任务 A: 向量点积运算
     timer::start("LinearAlgebra", "VectorDotProduct");
     double dot_product = 0;
     for (int i = 0; i < 2e7; ++i) {
@@ -136,7 +135,6 @@ int main() {
     }
     timer::end("LinearAlgebra", "VectorDotProduct");
 
-    // 任务 B: 模拟矩阵求踪 (Matrix Trace)
     timer::start("LinearAlgebra", "MatrixTrace");
     double trace = 0;
     for (int i = 0; i < 1e7; ++i) {
@@ -146,7 +144,6 @@ int main() {
 
 
     // --- 类别 2: NumberTheory (数论与级数相关) ---
-    // 任务 A: 莱布尼茨级数估算 Pi
     timer::start("NumberTheory", "PiSeries");
     double pi_estimate = 0;
     for (int i = 1; i < 1e7; ++i) {
@@ -154,7 +151,6 @@ int main() {
     }
     timer::end("NumberTheory", "PiSeries");
 
-    // 任务 B: 模拟素数筛选逻辑 (简单循环版)
     timer::start("NumberTheory", "PrimeSimulation");
     long long sum_primes = 0;
     for (int i = 2; i < 5e5; ++i) {
@@ -168,7 +164,6 @@ int main() {
 
 
     // --- 类别 3: SpecialFunctions (特殊函数相关) ---
-    // 任务 A: 指数增长模拟
     timer::start("SpecialFunctions", "ExpGrowth");
     double exp_sum = 0;
     for (int i = 0; i < 5e6; ++i) {
@@ -176,7 +171,6 @@ int main() {
     }
     timer::end("SpecialFunctions", "ExpGrowth");
 
-    // 任务 B: 对数统计
     timer::start("SpecialFunctions", "LogStatistics");
     double log_sum = 0;
     for (int i = 1; i < 5e6; ++i) {
@@ -186,7 +180,6 @@ int main() {
 
 
     std::cout << "\n--- FINAL COMPREHENSIVE REPORT ---" << std::endl;
-    // 确保在最后输出前 timer 是 enable 的
     timer::enable();
     std::ofstream null_ofs; 
     timer::print_all(null_ofs, true);
